@@ -1,6 +1,6 @@
 # Runbook: Rotating an API signing key
 
-_Last reviewed: 2026-12-07_
+_Last reviewed: 2026-12-09_
 
 ## When to use this
 Use this runbook when the situation in the title applies to a service owned by this repository.
