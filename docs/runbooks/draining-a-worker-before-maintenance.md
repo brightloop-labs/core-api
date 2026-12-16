@@ -1,6 +1,6 @@
 # Runbook: Draining a worker before maintenance
 
-_Last reviewed: 2026-12-02_
+_Last reviewed: 2026-12-16_
 
 ## When to use this
 Use this runbook when the situation in the title applies to a service owned by this repository.
